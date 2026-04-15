@@ -141,11 +141,12 @@ export default function RegisterPage() {
           </p>
         </div>
 
-        {/* Tagline below card */}
-        <p className="text-center text-[10px] text-white/20 font-semibold tracking-widest uppercase mt-4">
-          Free forever. No credit card.
-        </p>
       </div>
+
+      {/* Footer */}
+      <p className="absolute bottom-6 left-4 right-4 z-10 text-center text-[10px] text-white/20 font-semibold tracking-widest uppercase">
+        Free forever. No credit card.
+      </p>
     </div>
   )
 }

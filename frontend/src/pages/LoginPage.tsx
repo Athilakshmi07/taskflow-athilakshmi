@@ -133,11 +133,12 @@ export default function LoginPage() {
           </div> */}
         </div>
 
-        {/* Tagline below card */}
-        <p className="text-center text-[10px] text-white/20 font-semibold tracking-widest uppercase mt-4">
-          Your tasks. Your flow.
-        </p>
       </div>
+
+      {/* Footer */}
+      <p className="absolute bottom-6 left-4 right-4 z-10 text-center text-[10px] text-white/20 font-semibold tracking-widest uppercase">
+        Your tasks. Your flow.
+      </p>
     </div>
   )
 }

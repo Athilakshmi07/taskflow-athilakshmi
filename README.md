@@ -78,8 +78,8 @@ src/
 **Docker (recommended — matches how it will be reviewed):**
 
 ```bash
-git clone <repo-url>
-cd taskflow
+git clone https://github.com/Athilakshmi07/taskflow-athilakshmi.git
+cd frontend
 cp .env.example .env
 docker compose up --build
 ```
