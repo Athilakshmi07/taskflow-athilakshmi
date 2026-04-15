@@ -124,13 +124,13 @@ export default function LoginPage() {
           </p>
 
           {/* Demo credentials */}
-          <div className="mt-3.5 flex items-center gap-2 bg-emerald-500/[0.07] border border-emerald-500/[0.15] rounded-xl px-3 py-2">
+          {/* <div className="mt-3.5 flex items-center gap-2 bg-emerald-500/[0.07] border border-emerald-500/[0.15] rounded-xl px-3 py-2">
             <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_6px_rgba(52,211,153,0.8)]" />
             <p className="text-[10px] text-white/30 font-medium leading-snug">
               <span className="text-white/50 font-black">Demo:</span>{' '}
               jane@example.com &nbsp;·&nbsp; password123
             </p>
-          </div>
+          </div> */}
         </div>
 
         {/* Tagline below card */}
